@@ -1,0 +1,8 @@
+.git
+.gitignore
+data/*.json
+data/*.txt
+data/*.flag
+*.log
+.DS_Store
+Thumbs.db
